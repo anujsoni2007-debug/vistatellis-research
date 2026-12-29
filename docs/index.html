@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VistaTellis open research API and widget examples</title>
+<style>body{margin:4vw auto;padding:0 5%;max-width:1040px;font:17px/1.6 system-ui;color:#103642;background:#f6faf9}h1{font-size:clamp(2em,5vw,3.7em);letter-spacing:-.055em;line-height:1.08;max-width:840px}b,a{color:#00665c}pre{overflow:auto;padding:16px;background:#deefe9;border-radius:10px}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}iframe{width:100%;border:none;border-radius:16px;height:495px}</style>
+<body><b>VISTATELLIS / DEVELOPER EXAMPLES</b><h1>Explore supplier data and trade reports</h1>
+<p>Read-only examples for procurement analysts and developers. No API key required. Source years, sample limits and licences are included in the reports.</p>
+<p><a href="https://www.postman.com/sales-vistatellis-166367/vistatellis-public-data-api/collection/8plkga5/vistatellis-supplier-research-trade-and-widgets">Postman collection</a> · <a href="https://vistatellis.com/openapi.json">OpenAPI</a> · <a href="https://github.com/anujsoni2007-debug/vistatellis-research">Python examples</a></p>
+<h2>Look up import concentration</h2>
+<pre>curl 'https://vistatellis.com/api/v1/research?q=851713'
+curl 'https://vistatellis.com/api/v1/research?id=aus-851713&amp;format=csv'</pre>
+<p>Pass a report ID from the first response into the second request. Keep the HS code as text and the source year with the result. <a href="https://vistatellis.com/network/aus-851713">Check the Australian example</a>.</p>
+<h2>Try the embeds</h2><section><iframe title="Manufacturer comparison" src="https://vistatellis.com/embed?tool=suppliers"></iframe><iframe title="AI evaluation budget" src="https://vistatellis.com/embed?tool=budget"></iframe></section>
+<p>Embed either tool using an iframe. Change suppliers to budget for review cost estimates. The component sample is not a certification of interchangeability.</p>
+<pre>&lt;iframe title="Supplier comparison" width="100%" height="495"
+ src="https://vistatellis.com/embed?tool=suppliers"&gt;&lt;/iframe&gt;</pre>
+<p><a href="https://vistatellis.com/network">Methodology and data sources</a> · <a href="https://vistatellis.com/privacy">Privacy</a></p></body></html>
