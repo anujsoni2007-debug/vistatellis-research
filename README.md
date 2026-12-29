@@ -1,2 +1,19 @@
-# vistatellis-research
-Reproducible enterprise data research with the public VistaTellis APIs
+# VistaTellis enterprise research
+
+Explore [manufacturer availability and product imports](https://vistatellis.com/network) with free aggregate data. The [report index](https://vistatellis.com/api/v1/research) contains permanent report links and source editions. The underlying commercial files are excluded.
+
+## Compare smartphone imports
+
+Run `python3 research.py 851713` to retrieve the available market reports from VistaTellis and print import value in USD, origin concentration and source links. Use 850760 for lithium-ion batteries or 847130 for portable computers. Python 3 requires no additional packages.
+
+## Connect procurement tools
+
+Use [this CSV](https://vistatellis.com/api/v1/research?id=aus-851713&format=csv) in a spreadsheet or Power Query. Load to a staging table, preserving report URLs, source licence and edition. Use report and year for trade data or report and family for component profiles. Reconcile units and missing identifiers before joining to purchase orders. Never use the sample as an approved substitution list.
+
+[OpenAPI](https://vistatellis.com/openapi.json) · [Supplier widget](https://vistatellis.com/embed?tool=suppliers) · [Budget calculator](https://vistatellis.com/embed?tool=budget) · [Research feeds](https://vistatellis.com/discover/alerts) · [Commercial enquiries](https://vistatellis.com/quote)
+
+The generated research brief compares sampled markets using CEPII BACI. HHI sums squared country shares in percentage points. Values approach 10,000 when one origin dominates. This is a country exposure measure. Report years are historical and coverage varies by product. Source licences and links accompany each report.
+
+## Market briefs
+
+[Smartphones](smartphones.md) · [Lithium-ion batteries](batteries.md) · [Portable computers](computers.md)
