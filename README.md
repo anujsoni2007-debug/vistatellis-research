@@ -2,6 +2,8 @@
 
 Explore [manufacturer availability and product imports](https://vistatellis.com/network) with free aggregate data. The [report index](https://vistatellis.com/api/v1/research) contains permanent report links and source editions. The underlying commercial files are excluded.
 
+[Live widget documentation](https://anujsoni2007-debug.github.io/vistatellis-research/) · [Seven Postman requests](https://www.postman.com/sales-vistatellis-166367/vistatellis-public-data-api/collection/8plkga5/vistatellis-supplier-research-trade-and-widgets)
+
 ## Compare smartphone imports
 
 Run `python3 research.py 851713` to retrieve the available market reports from VistaTellis and print import value in USD, origin concentration and source links. Use 850760 for lithium-ion batteries or 847130 for portable computers. Python 3 requires no additional packages.
