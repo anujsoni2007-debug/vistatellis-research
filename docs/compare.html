@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Is a prepared dataset worth it? | VistaTellis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5ef;color:#133334;font:17px/1.55 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:32px 4%}h1,h2{font:normal clamp(34px,5vw,54px)/1.08 Georgia,serif;margin:.4em 0}h2{font-size:32px}h3{font-size:18px}a{color:#075953;text-underline-offset:4px}form,.columns,footer{display:flex;flex-wrap:wrap;gap:18px}form{padding:22px;background:#123b3e;color:white;border-radius:14px}label,section{flex:1 1 220px;min-width:0}input,select{padding:11px;font-size:16px;width:100%;border-radius:6px;border:0;margin-top:6px}article{padding:clamp(16px,4vw,36px);background:white;border:1px solid #d4ddd0;border-radius:14px;margin:22px 0;overflow-wrap:anywhere}.meta,.number{font-weight:700;color:#116351}.number{font-size:32px}small{display:block;color:#475958}output{display:block;margin:20px 0;background:#eef5ef;padding:12px}footer{align-items:center}.button{padding:12px 16px;border-radius:8px;background:#116351;color:white;text-decoration:none}
+</style>
+<main><a href="./">VistaTellis open research</a><h1>Build the CSV or buy it?</h1>
+<p>Compare seven worked examples. Enter your hourly cost and the preparation time you expect to save. The calculation runs on this device. Prices reflect 31 December 2026, in USD per edition. Check the current offer before ordering.</p>
+<form onsubmit="return false"><label>Market<select id="market"><option value="">All seven markets</option><option value="US">United States</option><option value="GB">United Kingdom</option><option value="AU">Australia</option><option value="CA">Canada</option><option value="DE">Deutschland</option><option value="SG">Singapore</option><option value="AE">United Arab Emirates</option></select></label><label>Hourly cost in USD<input type="number" id="cost" min="0.01" step="any"></label><label>Minutes saved<input type="number" id="time" min="0.01" step="any"></label></form>
+<article id="US" lang="en" data-price="99.99">
+<div class="meta">United States &nbsp; / &nbsp; FY2025 activity · Dec 2026 snapshot</div>
+<h2>Federal contract renewals</h2>
+<div class="number">32.4%</div><p>of sampled awards have a recorded 2027 end date</p>
+<small>The sample covers selected awards. Extensions, options and cancellations can move dates. An end date cannot establish that an agency will buy again.</small>
+<div class="columns"><section><h3>Prepare it yourself</h3><p>Filter awards, keep the latest modification per award key and check end dates against options.</p><a href="https://www.usaspending.gov/">Source data</a> · <a href="https://federalspend.com/data/downloads">Compare with FederalSpend downloads</a></section>
+<section><h3>Prepared CSV · US$99.99</h3><b>800 rows · 10 columns</b><p>Start with agency, NAICS, end date and award value in one table. Check extensions before adding a lead to your pipeline.</p>
+<a href="https://vistatellis.com/samples?id=real-us-contract-dates&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_us">Check sample</a> · <a href="https://vistatellis.com/datasets/real-us-contract-dates?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_us">Check price and licence</a></section></div>
+<output></output>
+<footer><a class="button" href="https://vistatellis.com/quote?item=real-us-contract-dates&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_us">Request a quote</a> <a href="https://vistatellis.com/market-briefs/us-federal-contract-end-dates?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_us">Method and findings</a> <a href="https://vistatellis.com/feeds/us.xml">Market RSS</a></footer>
+</article>
+<article id="GB" lang="en" data-price="49.99">
+<div class="meta">United Kingdom &nbsp; / &nbsp; Jan – Dec 2026</div>
+<h2>Single-bid awards</h2>
+<div class="number">59.2%</div><p>of rows with a positive bid count recorded one bid</p>
+<small>A single observed bid is a reason to check the award procedure. It cannot establish weak competition across the UK market.</small>
+<div class="columns"><section><h3>Prepare it yourself</h3><p>Join tender notices to individual lots. Exclude missing bid counts before calculating shares.</p><a href="https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages?updatedFrom=2026-06-01T00:00:00&amp;updatedTo=2026-06-28T23:59:59&amp;stages=award&amp;limit=100">Source data</a> · <a href="https://www.stotles.com/data">Compare with Stotles</a></section>
+<section><h3>Prepared CSV · US$49.99</h3><b>1,241 rows · 6 columns</b><p>Compare reported bid counts, single-bid flags and CPV codes at lot level. Check the award procedure before interpreting competition.</p>
+<a href="https://vistatellis.com/samples?id=real-uk-bid-counts&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_gb">Check sample</a> · <a href="https://vistatellis.com/datasets/real-uk-bid-counts?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_gb">Check price and licence</a></section></div>
+<output></output>
+<footer><a class="button" href="https://vistatellis.com/quote?item=real-uk-bid-counts&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_gb">Request a quote</a> <a href="https://vistatellis.com/market-briefs/uk-single-bid-awards?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_gb">Method and findings</a> <a href="https://vistatellis.com/feeds/gb.xml">Market RSS</a></footer>
+</article>
+<article id="AU" lang="en" data-price="19.99">
+<div class="meta">Australia &nbsp; / &nbsp; FY2016–17 to FY2024–25</div>
+<h2>Procurement mix</h2>
+<div class="number">74.28%</div><p>of reported contract value went to services in 2024–25</p>
+<small>These are reported contract values. They do not measure cash paid in that year or individual supplier revenue.</small>
+<div class="columns"><section><h3>Prepare it yourself</h3><p>Collect annual reports and reconcile contract counts against values reported in millions of AUD.</p><a href="https://www.finance.gov.au/about-us/publications/statistics-australian-government-procurement-contracts">Source data</a> · <a href="https://www.lovemetender.com.au/about/">Compare with Love Me Tender</a></section>
+<section><h3>Prepared CSV · US$19.99</h3><b>18 rows · 6 columns</b><p>Compare goods and services in one series with separate shares for count and contract value.</p>
+<a href="https://vistatellis.com/samples?id=real-australia-procurement&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_au">Check sample</a> · <a href="https://vistatellis.com/datasets/real-australia-procurement?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_au">Check price and licence</a></section></div>
+<output></output>
+<footer><a class="button" href="https://vistatellis.com/quote?item=real-australia-procurement&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_au">Request a quote</a> <a href="https://vistatellis.com/market-briefs/australia-goods-and-services?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_au">Method and findings</a> <a href="https://vistatellis.com/feeds/au.xml">Market RSS</a></footer>
+</article>
+<article id="CA" lang="en" data-price="29.99">
+<div class="meta">Canada &nbsp; / &nbsp; 2017–2025</div>
+<h2>Amendment exposure</h2>
+<div class="number">2.4%</div><p>net adjustment relative to original value in 2025</p>
+<small>Agency and category summaries can conceal offsetting changes. An individual contract amendment rate cannot be inferred.</small>
+<div class="columns"><section><h3>Prepare it yourself</h3><p>Separate original value and net amendments, then group low-value summaries by year, agency and category.</p><a href="https://open.canada.ca/data/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b/resource/2e9a82e2-bb18-4bff-a61e-59af3b429672">Source data</a> · <a href="https://canadabuys.canada.ca/en/procurement-and-contracting-data">Compare with CanadaBuys</a></section>
+<section><h3>Prepared CSV · US$29.99</h3><b>1,911 rows · 7 columns</b><p>Compare original and revised exposure without combining contract counts with amendment totals.</p>
+<a href="https://vistatellis.com/samples?id=real-canada-low-value&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_ca">Check sample</a> · <a href="https://vistatellis.com/datasets/real-canada-low-value?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_ca">Check price and licence</a></section></div>
+<output></output>
+<footer><a class="button" href="https://vistatellis.com/quote?item=real-canada-low-value&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_ca">Request a quote</a> <a href="https://vistatellis.com/market-briefs/canada-procurement-amendments?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_ca">Method and findings</a> <a href="https://vistatellis.com/feeds/ca.xml">Market RSS</a></footer>
+</article>
+<article id="DE" lang="de" data-price="29.99">
+<div class="meta">Deutschland &nbsp; / &nbsp; 2015–2024</div>
+<h2>Staatsausgaben nach Funktion</h2>
+<div class="number">49,4 %</div><p>des deutschen BIP entfielen 2024 auf Staatsausgaben</p>
+<small>Die Angaben für 2024 sind vorläufig. Die ausgewählten Gruppen bilden nur einen Teil der Gesamtausgaben ab.</small>
+<div class="columns"><section><h3>Prepare it yourself</h3><p>Laden Sie die Eurostat-Reihe und prüfen Sie Einheiten, COFOG-Codes und vorläufige Werte.</p><a href="https://doi.org/10.2908/gov_10a_exp">Source data</a> · <a href="https://doi.org/10.2908/gov_10a_exp">Compare with Eurostat</a></section>
+<section><h3>Prepared CSV · US$29.99</h3><b>800 rows · 7 columns</b><p>Vergleichen Sie die BIP-Anteile mit der jährlichen Veränderung in Prozentpunkten. Der Status des Vorjahres steht daneben.</p>
+<a href="https://vistatellis.com/samples?id=gov64-de&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_de">Check sample</a> · <a href="https://vistatellis.com/datasets/gov64-de?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_de">Check price and licence</a></section></div>
+<output></output>
+<footer><a class="button" href="https://vistatellis.com/quote?item=gov64-de&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_de">Request a quote</a> <a href="https://vistatellis.com/market-briefs/deutschland-staatsausgaben?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_de">Method and findings</a> <a href="https://vistatellis.com/feeds/de.xml">Market RSS</a></footer>
+</article>
+<article id="SG" lang="en" data-price="9.99">
+<div class="meta">Singapore &nbsp; / &nbsp; 2024</div>
+<h2>Import dependence</h2>
+<div class="number">38.2%</div><p>of reported 2024 imports came from three origins</p>
+<small>These annual merchandise flows exclude services. Country totals can obscure reliance on one supplier for a particular input.</small>
+<div class="columns"><section><h3>Prepare it yourself</h3><p>Select Singapore as importer, aggregate product flows by partner and divide by total imports for the same period.</p><a href="https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37">Source data</a> · <a href="https://www.singstat.gov.sg/modules/infographics/-/media/Files/visualising_data/infographics/trade_and_investment/singapore-international-trade.pdf">Compare with SingStat</a></section>
+<section><h3>Prepared CSV · US$9.99</h3><b>220 rows · 10 columns</b><p>Review import shares by partner alongside export shares and product counts. Use product-level sources for a specific component.</p>
+<a href="https://vistatellis.com/samples?id=partners-702&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_sg">Check sample</a> · <a href="https://vistatellis.com/datasets/partners-702?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_sg">Check price and licence</a></section></div>
+<output></output>
+<footer><a class="button" href="https://vistatellis.com/quote?item=partners-702&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_sg">Request a quote</a> <a href="https://vistatellis.com/market-briefs/singapore-import-dependence?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_sg">Method and findings</a> <a href="https://vistatellis.com/feeds/sg.xml">Market RSS</a></footer>
+</article>
+<article id="AE" lang="en" data-price="9.99">
+<div class="meta">United Arab Emirates &nbsp; / &nbsp; 2024</div>
+<h2>Trade balance by partner</h2>
+<div class="number">US$28.38bn</div><p>goods trade deficit with China in 2024</p>
+<small>These figures describe the recorded merchandise trade in this edition. Services and domestic value added require separate evidence.</small>
+<div class="columns"><section><h3>Prepare it yourself</h3><p>Filter the merchandise flows for the UAE. Keep exports and imports in the same units before subtracting by partner.</p><a href="https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37">Source data</a> · <a href="https://wits.worldbank.org/countrysnapshot/en/ARE">Compare with World Bank WITS</a></section>
+<section><h3>Prepared CSV · US$9.99</h3><b>118 rows · 10 columns</b><p>Compare balance and two-way trade side by side, keeping high volumes separate from large net positions.</p>
+<a href="https://vistatellis.com/samples?id=partners-784&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_ae">Check sample</a> · <a href="https://vistatellis.com/datasets/partners-784?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_ae">Check price and licence</a></section></div>
+<output></output>
+<footer><a class="button" href="https://vistatellis.com/quote?item=partners-784&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_ae">Request a quote</a> <a href="https://vistatellis.com/market-briefs/uae-trade-balance?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=decision_ae">Method and findings</a> <a href="https://vistatellis.com/feeds/ae.xml">Market RSS</a></footer>
+</article></main>
+<script>
+const market=document.querySelector('#market'),cost=document.querySelector('#cost'),minutes=document.querySelector('#time')
+function update(){
+ const r=+cost.value,t=+minutes.value
+ for(const a of document.querySelectorAll('article')){
+  a.hidden=!!market.value&&market.value!==a.id
+  const p=+a.dataset.price
+  a.querySelector('output').textContent=r>0&&t>0&&r<100000&&t<100000?'Break-even at '+Math.ceil(p*60/r)+' minutes. Estimated time value minus price in USD '+(Math.round((r*t/60-p)*100)/100).toFixed(2):'Enter two positive numbers to compare preparation costs.'
+ }
+}
+market.value=[...market.options].some(o=>o.value===location.hash.slice(1))?location.hash.slice(1):''
+document.querySelector('form').addEventListener('input',update)
+update()
+</script></html>

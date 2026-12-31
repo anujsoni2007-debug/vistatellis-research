@@ -1,5 +1,7 @@
 # VistaTellis enterprise research
 
+[Compare source data with prepared CSV editions](https://anujsoni2007-debug.github.io/vistatellis-research/compare.html) · Estimate preparation costs locally, review sample coverage and subscribe to one of seven market feeds.
+
 ## Market research highlights
 
 VistaTellis calculations for the December 2026 release. The links include the observation period, method, source and limitations. The figures cover different populations and periods.
