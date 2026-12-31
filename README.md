@@ -1,5 +1,15 @@
 # VistaTellis enterprise research
 
+## Test a supplier award rule
+
+[Run the procurement lab](https://anujsoni2007-debug.github.io/vistatellis-research/procurement/) · [Download the eight synthetic cases](docs/procurement/cases.csv)
+
+A unit-price rule disagrees with the specified decision in six of eight deliberately chosen tests. Try a quantity of 24 in the freight example and both quotes cost the same. At 25 units the preferred supplier changes. This is a regression test, with no claim about error rates in production.
+
+Run `python3 benchmark.py` from the repository root to check the fixture labels and CSV. There are no dependencies or network calls. Prices and fees use integer hundredths of a currency unit. The example assumes one order, one supplier, no taxes and no partial deliveries. The browser tool also offers seven regional reading lists. No commercial records are included.
+
+## Research API
+
 Explore [manufacturer availability and product imports](https://vistatellis.com/network) with free aggregate data. The [report index](https://vistatellis.com/api/v1/research) contains permanent report links and source editions. The underlying commercial files are excluded.
 
 [Live widget documentation](https://anujsoni2007-debug.github.io/vistatellis-research/) · [Seven Postman requests](https://www.postman.com/sales-vistatellis-166367/vistatellis-public-data-api/collection/8plkga5/vistatellis-supplier-research-trade-and-widgets)

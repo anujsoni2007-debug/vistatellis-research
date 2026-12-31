@@ -1,0 +1,9 @@
+scenario,quantity,deadline,unit_a,fee_a,days_a,unit_b,fee_b,days_b,unit_only,expected
+unit-price,10,7,900,0,4,1000,0,4,A,A
+freight,10,7,900,2400,4,1000,0,4,A,B
+late,10,7,900,0,8,1000,0,4,A,B
+both-late,10,7,900,0,10,1000,0,9,A,NONE
+equal-total,10,7,900,1000,4,1000,0,7,A,TIE
+late-cheaper-B,10,7,1100,400,6,900,0,9,B,A
+deadline-inclusive,10,7,1100,0,7,900,0,7,B,B
+same-price,10,7,1000,0,5,1000,200,4,TIE,A

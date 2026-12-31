@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare supplier quotes with freight and deadlines | VistaTellis</title>
+<meta name="description" content="Run eight free, reproducible procurement tests. See when unit price gives the wrong result, change your order quantity and download the cases as CSV.">
+<link rel="canonical" href="https://anujsoni2007-debug.github.io/vistatellis-research/procurement/">
+<meta name="referrer" content="origin"><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="wrap"><a href="../">VistaTellis Research</a><span>Procurement lab &nbsp; / &nbsp; 01</span></div></header>
+<main class="wrap">
+<div class="intro"><span class="cap">SUPPLIER SELECTION &nbsp; • &nbsp; OPEN EXERCISE</span>
+<h1>When does the cheaper quote cost more?</h1>
+<p>Supplier A saves you $1 per unit but charges $24 for delivery. At 10 units B wins. At 24 they tie. Try 25, then change the deadline.</p></div>
+<noscript>Enable JavaScript for the calculator or <a href="cases.csv">download the cases</a>.</noscript>
+<section class="lab"><div class="controls"><label>Research market<select id="market"></select></label><label>Test case<select id="scenario"></select></label></div>
+<div class="controls"><label>Quantity<input id="quantity" type="number" min="1" max="1000000" step="1" required></label><label>Deadline in days<input id="deadline" type="number" min="0" max="3650" step="1" required></label></div>
+<div class="bids" id="bids"></div>
+<div aria-live="polite" id="result"></div>
+<p class="small">No uploads or sign-in. Calculations run here in your browser. Use one currency per test. Market selection changes the currency label and research links only. No exchange rates, taxes or duties are applied.</p></section>
+<section><h2>Six counterexamples in eight cases</h2>
+<p>These deliberately difficult teaching examples expose mistakes in a unit-price rule. This fraction does not estimate how often buyers make mistakes. The rule below considers each bid separately and awards the full order to a single supplier.</p>
+<ol><li>Reject bids arriving after the deadline. The last day counts.</li><li>Multiply the unit price by quantity and add the one-time freight fee.</li><li>Choose the lowest eligible total. Report equal costs as a tie and no eligible bids as no award.</li></ol>
+<div class="scroll"><table><thead><tr><th>Scenario</th><th>Unit price only</th><th>With delivery</th></tr></thead><tbody id="cases"></tbody></table></div>
+<p><a href="cases.csv" download>Download 8 original cases (.csv)</a> &nbsp; <a href="https://github.com/anujsoni2007-debug/vistatellis-research/blob/main/benchmark.py">Reproduce in Python</a></p>
+<p class="small">The CSV stores monetary amounts in hundredths of a currency unit. All inputs are invented for this exercise. The table always shows the original cases.</p></section>
+<section><h2>Further research</h2><p id="reading"></p>
+<p>To compare supplier concentration, inspect a market’s exports and imports by partner. Country totals cannot tell you whether an individual supplier will meet your deadline.</p>
+<div class="markets"><a href="https://vistatellis.com/datasets/partners-842?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=procurement_lab_us">United States trade partners</a> <a href="https://vistatellis.com/datasets/partners-826?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=procurement_lab_gb">United Kingdom trade partners</a> <a href="https://vistatellis.com/datasets/partners-36?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=procurement_lab_au">Australia trade partners</a> <a href="https://vistatellis.com/datasets/partners-124?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=procurement_lab_ca">Canada trade partners</a> <a href="https://vistatellis.com/datasets/partners-276?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=procurement_lab_de">Germany trade partners</a> <a href="https://vistatellis.com/datasets/partners-702?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=procurement_lab_sg">Singapore trade partners</a> <a href="https://vistatellis.com/datasets/partners-784?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=procurement_lab_ae">United Arab Emirates trade partners</a></div>
+<p class="small">Supporting links lead to VistaTellis research pages, some of which describe commercial datasets. The eight examples above are independent of those products.</p></section>
+</main><footer class="wrap">VistaTellis Research &nbsp; / &nbsp; <a href="https://github.com/anujsoni2007-debug/vistatellis-research">Source and methodology</a></footer>
+<script src="examples.js"></script><script src="lab.js"></script></body></html>
