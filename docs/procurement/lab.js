@@ -42,6 +42,41 @@ if(typeof document!=='undefined'){
   a.replaceChildren()
   const l=text(a,'a',name+' · '+topic+' methodology')
   l.href='https://vistatellis.com/datasets/'+slug+'?utm_source=github&utm_medium=referral&utm_campaign=procurement_lab_'+code.toLowerCase()
+  const briefs={
+ "US": [
+  "Which US federal contracts end in 2027?",
+  "https://vistatellis.com/market-briefs/us-federal-contract-end-dates?utm_source=github&utm_medium=referral&utm_campaign=market_lab_us"
+ ],
+ "GB": [
+  "How often did UK awards attract one bid?",
+  "https://vistatellis.com/market-briefs/uk-single-bid-awards?utm_source=github&utm_medium=referral&utm_campaign=market_lab_gb"
+ ],
+ "AU": [
+  "Where did Australian procurement dollars go?",
+  "https://vistatellis.com/market-briefs/australia-goods-and-services?utm_source=github&utm_medium=referral&utm_campaign=market_lab_au"
+ ],
+ "CA": [
+  "How did amendments change Canadian contract values?",
+  "https://vistatellis.com/market-briefs/canada-procurement-amendments?utm_source=github&utm_medium=referral&utm_campaign=market_lab_ca"
+ ],
+ "DE": [
+  "Staatsausgaben in Deutschland nach Aufgabenbereichen",
+  "https://vistatellis.com/market-briefs/deutschland-staatsausgaben?utm_source=github&utm_medium=referral&utm_campaign=market_lab_de"
+ ],
+ "SG": [
+  "How concentrated are Singapore’s merchandise imports?",
+  "https://vistatellis.com/market-briefs/singapore-import-dependence?utm_source=github&utm_medium=referral&utm_campaign=market_lab_sg"
+ ],
+ "AE": [
+  "Which partners drive the UAE goods trade balance?",
+  "https://vistatellis.com/market-briefs/uae-trade-balance?utm_source=github&utm_medium=referral&utm_campaign=market_lab_ae"
+ ]
+}
+  if(briefs[code]){
+   const [title,href]=briefs[code]
+   a.appendChild(document.createElement('br'))
+   text(a,'a',title).href=href
+  }
   el('bids').querySelectorAll('h3').forEach((x,i)=>x.textContent='Supplier '+(i?'B':'A')+' · '+currency)
   render()
  }

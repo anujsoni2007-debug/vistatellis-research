@@ -1,5 +1,17 @@
 # VistaTellis enterprise research
 
+## Market research highlights
+
+VistaTellis calculations for the December 2026 release. The links include the observation period, method, source and limitations. The figures cover different populations and periods.
+
+- **[United States](https://vistatellis.com/market-briefs/us-federal-contract-end-dates?utm_source=github&utm_medium=referral&utm_campaign=market_repo_us)** · 32.4% of sampled awards have a recorded 2027 end date
+- **[United Kingdom](https://vistatellis.com/market-briefs/uk-single-bid-awards?utm_source=github&utm_medium=referral&utm_campaign=market_repo_gb)** · 59.2% of rows with a positive bid count recorded one bid
+- **[Australia](https://vistatellis.com/market-briefs/australia-goods-and-services?utm_source=github&utm_medium=referral&utm_campaign=market_repo_au)** · 74.28% of reported contract value went to services in 2024–25
+- **[Canada](https://vistatellis.com/market-briefs/canada-procurement-amendments?utm_source=github&utm_medium=referral&utm_campaign=market_repo_ca)** · 2.4% net adjustment relative to original value in 2025
+- **[Deutschland](https://vistatellis.com/market-briefs/deutschland-staatsausgaben?utm_source=github&utm_medium=referral&utm_campaign=market_repo_de)** · 49,4 % des deutschen BIP entfielen 2024 auf Staatsausgaben
+- **[Singapore](https://vistatellis.com/market-briefs/singapore-import-dependence?utm_source=github&utm_medium=referral&utm_campaign=market_repo_sg)** · 38.2% of reported 2024 imports came from three origins
+- **[United Arab Emirates](https://vistatellis.com/market-briefs/uae-trade-balance?utm_source=github&utm_medium=referral&utm_campaign=market_repo_ae)** · US$28.38bn goods trade deficit with China in 2024
+
 ## Test a supplier award rule
 
 [Run the procurement lab](https://anujsoni2007-debug.github.io/vistatellis-research/procurement/) · [Download the eight synthetic cases](docs/procurement/cases.csv)
